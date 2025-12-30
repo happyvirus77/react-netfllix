@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/happyvirus77/react-netfllix.git/static/css/main.20a3e833.css",
+    "main.js": "/happyvirus77/react-netfllix.git/static/js/main.66739e45.js",
+    "static/js/453.b5ae2f7a.chunk.js": "/happyvirus77/react-netfllix.git/static/js/453.b5ae2f7a.chunk.js",
+    "static/media/netfllixLogo.png": "/happyvirus77/react-netfllix.git/static/media/netfllixLogo.5fff0760a8b1a9e4b118.png",
+    "index.html": "/happyvirus77/react-netfllix.git/index.html",
+    "main.20a3e833.css.map": "/happyvirus77/react-netfllix.git/static/css/main.20a3e833.css.map",
+    "main.66739e45.js.map": "/happyvirus77/react-netfllix.git/static/js/main.66739e45.js.map",
+    "453.b5ae2f7a.chunk.js.map": "/happyvirus77/react-netfllix.git/static/js/453.b5ae2f7a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.20a3e833.css",
+    "static/js/main.66739e45.js"
+  ]
+}
