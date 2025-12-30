@@ -1,0 +1,117 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff; /* 기본 글자색 흰색 */
+}
+
+.container, .app, body {
+  width: 100%;
+}
+/* ===== Row 기본 ===== */
+.row{
+  margin-left: 20px;
+  color: white;
+}
+
+.row h2{
+  padding-left: 20px;
+}
+
+/* ===== Slider ===== */
+.slider{
+  position: relative;
+}
+
+/* ===== 화살표 ===== */
+.slider__arrow{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 60px;
+  height: 120px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  z-index: 10;
+  border: none;
+  background: rgba(20,20,20,0);
+  transition: 300ms ease-in-out;
+  visibility: hidden;
+}
+
+.slider__arrow-left{ left: 0; }
+.slider__arrow-right{ right: 0; }
+
+.slider:hover .slider__arrow{
+  visibility: visible;
+}
+
+.slider__arrow:hover{
+  background: rgba(20,20,20,0.5);
+}
+
+.arrow{
+  color: white;
+  font-size: 32px;
+}
+
+/* ===== 포스터 컨테이너 ===== */
+.row__posters{
+  display: flex;
+  gap: 12px;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  padding: 20px 60px;     /* 화살표 공간만 최소 확보 */
+  scroll-behavior: smooth;
+}
+
+.row__posters::-webkit-scrollbar{
+  display: none;
+}
+
+/* ============================= */
+/* ✅ 가로형 Row (backdrop) */
+/* ============================= */
+.row__poster{
+  flex: 0 0 calc((100% - 48px) / 5); /* 12px gap * 4 */
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 200ms ease-in-out;
+}
+
+.row__poster:hover{
+  transform: scale(1.06);
+}
+
+/* ============================= */
+/* ✅ 세로형 Row (poster) */
+/* ============================= */
+.row__posterLarge{
+  flex: 0 0 calc((100% - 48px) / 5); /* 🔥 5개 유지 */
+  aspect-ratio: 2 / 3;              /* 🔥 세로 포스터 비율 */
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 200ms ease-in-out;
+}
+
+.row__posterLarge:hover{
+  transform: scale(1.06);
+}
+/* auto 폭 관련 설정이 있으면 제거/주석 처리 */
+.row__slide { 
+  /* width: auto;  ❌ 제거 */
+}
+
+/* 이미지는 슬라이드 안에서 꽉 차게 */
+.row__poster,
+.row__posterLarge {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
